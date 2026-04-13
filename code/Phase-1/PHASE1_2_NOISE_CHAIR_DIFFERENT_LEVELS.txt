@@ -1,0 +1,639 @@
+PHASE1 PARTIAL FOR CHAIR 0.7,.0.5, 0.3, 0.1
+--------------------------------------------
+s445541@julia2 ~/myphase1project $ cat eval_phase1_chair_2310828.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.1799
+Acc@5 = 0.4892
+Acc@10 = 0.6835
+mAP = 0.3300
+s445541@julia2 ~/myphase1project $ cat  eval_phase1_chair_2310836.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0360
+Acc@5 = 0.1583
+Acc@10 = 0.2518
+mAP = 0.1168
+s445541@julia2 ~/myphase1project $ cat eval_phase1_chair_2310838.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0360
+Acc@5 = 0.0935
+Acc@10 = 0.2230
+mAP = 0.1035
+s445541@julia2 ~/myphase1project $ cat eval_phase1_chair_2310839.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0216
+Acc@5 = 0.1223
+Acc@10 = 0.2302
+mAP = 0.0987
+
+PHASE1 FOR SHOE PARTIAL 0.7, 0.5, 0.3, 0.1:
+----------------------------------------------
+s445541@julia2 ~/myphase1project $ cat eval_phase1_shoe_2310841.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.1381
+Acc@5 = 0.3739
+Acc@10 = 0.5015
+mAP = 0.2525
+s445541@julia2 ~/myphase1project $ cat eval_phase1_shoe_2310843.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0495
+Acc@5 = 0.1502
+Acc@10 = 0.2297
+mAP = 0.1160
+s445541@julia2 ~/myphase1project $ cat eval_phase1_shoe_2310844.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0030
+Acc@5 = 0.0255
+Acc@10 = 0.0450
+mAP = 0.0272
+s445541@julia2 ~/myphase1project $ cat eval_phase1_shoe_2310845.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0030
+Acc@5 = 0.0225
+Acc@10 = 0.0450
+mAP = 0.0270
+
+PHASE1 NOISE CHAIR DIFFERENT LEVELS: 2,5,10,20
+------------------------------------------------
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase1_chair_2310920.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.6331
+Acc@5 = 0.8921
+Acc@10 = 0.9640
+mAP = 0.7517
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase1chair.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase1_chair_2310922.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.6259
+Acc@5 = 0.8849
+Acc@10 = 0.9712
+mAP = 0.7475
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase1chair.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase1_chair_2310924.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.6403
+Acc@5 = 0.8921
+Acc@10 = 0.9568
+mAP = 0.7552
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase1chair.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase1_chair_2310925.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.6331
+Acc@5 = 0.8777
+Acc@10 = 0.9640
+mAP = 0.7533
+
+PHASE1 NOISE SHOE: 2,5,10,20
+---------------------------
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase1_shoe_2310928.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.2628
+Acc@5 = 0.5991
+Acc@10 = 0.7207
+mAP = 0.4151
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase1shoe.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase1_shoe_2310929.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.2628
+Acc@5 = 0.6051
+Acc@10 = 0.7222
+mAP = 0.4146
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase1shoe.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase1_shoe_2310930.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.2613
+Acc@5 = 0.6051
+Acc@10 = 0.7207
+mAP = 0.4134
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase1shoe.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase1_shoe_2310931.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.2643
+Acc@5 = 0.6021
+Acc@10 = 0.7282
+mAP = 0.4166
+
+
+PHASE2 FOR PARTIAL FOR CHAIR 0.7, 0.5, 0.3, 0.1:
+------------------------------------------------
+s445541@julia2 ~/myphase1project $ cat  eval_phase2_chair_2310847.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.1151
+Acc@5 = 0.3381
+Acc@10 = 0.5827
+mAP = 0.2489
+s445541@julia2 ~/myphase1project $ cat  eval_phase2_chair_2310850.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0216
+Acc@5 = 0.1511
+Acc@10 = 0.2518
+mAP = 0.1140
+s445541@julia2 ~/myphase1project $ cat  eval_phase2_chair_2310851.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0216
+Acc@5 = 0.1367
+Acc@10 = 0.2086
+mAP = 0.1002
+s445541@julia2 ~/myphase1project $ cat  eval_phase2_chair_2310853.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0216
+Acc@5 = 0.1079
+Acc@10 = 0.2158
+mAP = 0.0975
+
+PHASE2 SHOE FOR PARTIAL 0.7, 0.5, 0.3, 0.1:
+--------------------------------------------
+s445541@julia2 ~/myphase1project $ cat eval_phase2_shoe_2310857.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.1441
+Acc@5 = 0.3889
+Acc@10 = 0.5435
+mAP = 0.2676
+s445541@julia2 ~/myphase1project $ cat eval_phase2_shoe_2310860.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0075
+Acc@5 = 0.0541
+Acc@10 = 0.0991
+mAP = 0.0470
+s445541@julia2 ~/myphase1project $ cat eval_phase2_shoe_2310862.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0045
+Acc@5 = 0.0240
+Acc@10 = 0.0480
+mAP = 0.0277
+s445541@julia2 ~/myphase1project $ cat eval_phase2_shoe_2310863.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting partial sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.0045
+Acc@5 = 0.0225
+Acc@10 = 0.0495
+mAP = 0.0273
+
+PHASE2 CHAIR FOR NOISE DIFFERENT LEVELS:2, 5,10, 20 STROKES
+--------------------------------------------------------------
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase2_chair_2310939.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.5324
+Acc@5 = 0.8633
+Acc@10 = 0.9568
+mAP = 0.6847
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase2_chair.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase2_chair_2310941.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.5180
+Acc@5 = 0.8633
+Acc@10 = 0.9568
+mAP = 0.6733
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase2_chair.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase2_chair_2310942.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.5180
+Acc@5 = 0.8633
+Acc@10 = 0.9568
+
+
+(myphase1project) s445541@julia2 ~/myphase1project $ sbatch run_eval_phase2_chair.slurm
+Submitted batch job 2310943
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase2_chair_2310943.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.5180
+Acc@5 = 0.8705
+Acc@10 = 0.9568
+mAP = 0.6756
+
+PHASE2 SHOE FOR NOIS DIFFERENT LEVELS 2,5,10,20:
+-----------------------------------------------
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase2_shoe_2310944.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.2643
+Acc@5 = 0.6186
+Acc@10 = 0.7538
+mAP = 0.4289
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase2_shoe.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase2_shoe_2310945.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.2643
+Acc@5 = 0.6141
+Acc@10 = 0.7553
+mAP = 0.4287
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase2_shoe.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase2_shoe_2310946.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.2628
+Acc@5 = 0.6216
+Acc@10 = 0.7508
+mAP = 0.4269
+(myphase1project) s445541@julia2 ~/myphase1project $ nano run_eval_phase2_shoe.slurm
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_phase2_shoe_2310947.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+Extracting noisy sketch embeddings...
+Extracting photo embeddings...
+Acc@1 = 0.2568
+Acc@5 = 0.6201
+Acc@10 = 0.7492
+mAP = 0.4216
+
+
+BASELINE NOISE FOR SHOE 0.1,0.3, 0.6, 1.0
+--------------------------------------------
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_shoe_2311280.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on NOISY sketches
+Loaded 666 test pairs
+
+RESULTS (Noise):
+Top-1  : 0.0075
+Top-5  : 0.0691
+Top-10 : 0.1126
+
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_shoe_2311283.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on NOISY sketches
+Loaded 666 test pairs
+
+RESULTS (Noise):
+Top-1  : 0.0045
+Top-5  : 0.0646
+Top-10 : 0.1156
+mAP    : 0.0519
+
+             
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_shoe_2311286.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on NOISY sketches
+Loaded 666 test pairs
+
+RESULTS (Noise):
+Top-1  : 0.0045
+Top-5  : 0.0646
+Top-10 : 0.1096
+mAP    : 0.0518
+
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_shoe_2311288.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on NOISY sketches
+Loaded 666 test pairs
+
+RESULTS (Noise):
+Top-1  : 0.0060
+Top-5  : 0.0706
+Top-10 : 0.1156
+mAP    : 0.0538
+
+CHAIR FOR NOISE 0.1,0.3,0.6,1.0
+-------------------------------
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_chair_2311295.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on NOISY sketches
+Loaded 139 test pairs
+
+RESULTS (Noise):
+Top-1  : 0.0432
+Top-5  : 0.1511
+Top-10 : 0.2662
+mAP    : 0.1202
+
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_chair_2311297.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on NOISY sketches
+Loaded 139 test pairs
+
+RESULTS (Noise):
+Top-1  : 0.0432
+Top-5  : 0.1439
+Top-10 : 0.2662
+mAP    : 0.1156
+
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_chair_2311299.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on NOISY sketches
+Loaded 139 test pairs
+
+RESULTS (Noise):
+Top-1  : 0.0360
+Top-5  : 0.1439
+Top-10 : 0.2662
+mAP    : 0.1123
+
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_chair_2311301.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on NOISY sketches
+Loaded 139 test pairs
+
+RESULTS (Noise):
+Top-1  : 0.0360
+Top-5  : 0.1439
+Top-10 : 0.2734
+mAP    : 0.1114
+
+BASELINE PARTIAL FOR CHAIR 0.7,0.5,0.3,0.1
+------------------------------------------
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_chair_2311322.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on PARTIAL sketches
+Loaded 139 test pairs
+
+RESULTS (Partial):
+Top-1  : 0.0216
+Top-5  : 0.1151
+Top-10 : 0.2230
+mAP    : 0.0839
+
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_chair_2311328.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on PARTIAL sketches
+Loaded 139 test pairs
+
+RESULTS (Partial):
+Top-1  : 0.0216
+Top-5  : 0.1151
+Top-10 : 0.2158
+mAP    : 0.0839
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_chair_2311329.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on PARTIAL sketches
+Loaded 139 test pairs
+
+RESULTS (Partial):
+Top-1  : 0.0216
+Top-5  : 0.1007
+Top-10 : 0.2374
+mAP    : 0.0852
+
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_chair_2311364.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on PARTIAL sketches
+Loaded 139 test pairs
+
+RESULTS (Partial):
+Top-1  : 0.0216
+Top-5  : 0.1151
+Top-10 : 0.2158
+mAP    : 0.0839
+
+BASELINE PARTIAL FOR SHOE 0.7,0.5,0.3,0.1:
+--------------------------------------------
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_shoe_2311368.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+l
+Evaluating BASELINE on PARTIAL sketches
+Loaded 666 test pairs
+
+RESULTS (Partial):
+Top-1  : 0.0045
+Top-5  : 0.0240
+Top-10 : 0.0511
+mAP    : 0.0299
+
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_shoe_2311372.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on PARTIAL sketches
+Loaded 666 test pairs
+
+RESULTS (Partial):
+Top-1  : 0.0045
+Top-5  : 0.0255
+Top-10 : 0.0495
+mAP    : 0.0295
+
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_shoe_2311374.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on PARTIAL sketches
+Loaded 666 test pairs
+
+RESULTS (Partial):
+Top-1  : 0.0045
+Top-5  : 0.0225
+Top-10 : 0.0480
+mAP    : 0.0302
+
+(myphase1project) s445541@julia2 ~/myphase1project $ cat eval_baseline_shoe_2311377.out
+Torch: 2.7.1+cu118
+CUDA: True
+Job running on node: jn011
+CUDA visible devices: 0
+
+Evaluating BASELINE on PARTIAL sketches
+Loaded 666 test pairs
+
+RESULTS (Partial):
+Top-1  : 0.0045
+Top-5  : 0.0255
+Top-10 : 0.0541
+mAP    : 0.0299
